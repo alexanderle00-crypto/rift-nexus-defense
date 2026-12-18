@@ -27,11 +27,9 @@ that split into weaker rifts when hit. 40 waves, a Rift Titan boss every 10, the
 ## Releasing an update
 
 1. Change the game in `web/index.html` and push to `main` (the web version redeploys automatically).
-2. Push a version tag to build a new Windows installer:
-   ```bash
-   git tag v1.0.1 && git push origin v1.0.1
-   ```
-   Installed copies pick up the new release on their next launch.
+2. To ship a new Windows installer, raise `"version"` in `package.json` (for example `1.0.0` → `1.0.1`)
+   and push to `main`. GitHub Actions builds the .exe and publishes it as a release; installed copies
+   pick it up on their next launch. (You can also run the *Build Windows app* workflow from the Actions tab.)
 
 ## Develop
 

@@ -41,7 +41,8 @@
       {
         "provider": "github",
         "owner": "alexanderle00-crypto",
-        "repo": "rift-nexus-defense"
+        "repo": "rift-nexus-defense",
+        "releaseType": "release"
       }
     ]
   },

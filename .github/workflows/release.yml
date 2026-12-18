@@ -1,9 +1,12 @@
 name: Build Windows app
 
-# Push a tag like v1.0.1 to build the .exe and publish it as a GitHub Release.
+# Bump "version" in package.json and push to main (or push a tag like v1.0.1)
+# to build the .exe and publish it as a GitHub Release.
 # Installed copies of the game find the new release and update themselves.
 on:
   push:
+    branches: [main]
+    paths: ['package.json']
     tags: ['v*']
   workflow_dispatch:
 
