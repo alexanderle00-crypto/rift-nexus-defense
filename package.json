@@ -1,0 +1,52 @@
+{
+  "name": "rift-nexus-defense",
+  "productName": "Rift Nexus Defense",
+  "version": "1.0.0",
+  "description": "Crossover tower defense game: heroes from many fandoms vs. the rifts.",
+  "main": "electron/main.js",
+  "author": "Rift Nexus Defense",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never",
+    "release": "electron-builder --win --publish always"
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "io.github.riftnexus.defense",
+    "productName": "Rift Nexus Defense",
+    "files": [
+      "electron/**",
+      "web/**",
+      "package.json"
+    ],
+    "icon": "web/icon.png",
+    "win": {
+      "target": "nsis",
+      "artifactName": "Rift-Nexus-Defense-Setup-${version}.exe"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "alexanderle00-crypto",
+        "repo": "rift-nexus-defense"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexanderle00-crypto/rift-nexus-defense.git"
+  }
+}
