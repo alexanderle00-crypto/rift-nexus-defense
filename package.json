@@ -1,7 +1,7 @@
 {
   "name": "rift-nexus-defense",
   "productName": "Rift Nexus Defense",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Crossover tower defense game: heroes from many fandoms vs. the rifts.",
   "main": "electron/main.js",
   "author": "Rift Nexus Defense",

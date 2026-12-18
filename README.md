@@ -1,7 +1,7 @@
 # Rift Nexus Defense
 
-A crossover tower defense game. Heroes from Jujutsu Kaisen, ULTRAKILL, Murder Drones,
-Chainsaw Man, Undertale and Vocaloid hold a winding path against waves of rift orbs
+A crossover tower defense game. 19 heroes from Jujutsu Kaisen, ULTRAKILL, Murder Drones,
+Chainsaw Man, Undertale, Vocaloid, Hollow Knight and Demon Slayer hold a winding path against waves of rift orbs
 that split into weaker rifts when hit. 40 waves, a Rift Titan boss every 10, then endless freeplay.
 
 | Hero | From | Style | Ultimate |
@@ -9,13 +9,22 @@ that split into weaker rifts when hit. 40 waves, a Rift Titan boss every 10, the
 | Yuji Itadori | Jujutsu Kaisen | Close-range punches, Black Flash crits | — |
 | Satoru Gojo | Jujutsu Kaisen | Piercing beam → Hollow Purple | Domain: Infinite Void (freezes all rifts) |
 | Ryomen Sukuna | Jujutsu Kaisen | Random slashes in range | Malevolent Shrine |
+| Megumi Fushiguro | Jujutsu Kaisen | Homing Divine Dogs | — |
 | V1 | ULTRAKILL | Coin ricochet chain shots | Blood is Fuel (+lives) |
+| V2 | ULTRAKILL | Shotgun spread | — |
 | Gabriel | ULTRAKILL | Piercing holy spears | — |
+| Minos Prime | ULTRAKILL | Slow, crushing area blows | DIE! (huge blast) |
 | Uzi Doorman | Murder Drones | Long-range railgun | Solver Overload (hits everything) |
 | Serial Designation N | Murder Drones | Very fast claws | — |
+| Serial Designation J | Murder Drones | Explosive shots | — |
+| Cyn | Murder Drones | Drags rifts back down the path | — |
 | Denji | Chainsaw Man | Chainsaw crowd shredding | — |
+| Power | Chainsaw Man | Piercing blood spears | — |
 | Sans | Undertale | Bone pulse that slows | — |
+| Undyne | Undertale | Spear rain on random rifts | — |
 | Hatsune Miku | Vocaloid | Support: speeds up nearby heroes | — |
+| The Knight | Hollow Knight | Quick nail strikes | — |
+| Tanjiro Kamado | Demon Slayer | Water Breathing sweeps | — |
 
 ## Play
 
